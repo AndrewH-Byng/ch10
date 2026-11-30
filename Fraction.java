@@ -1,11 +1,15 @@
+import java.util.Random;
 public class Fraction {
 
 	// instance varialbe (attribute or fields)
 	private int numerator, denominator; 
 	// constructors 
+	
+	Random rand = new Random();
+	
 	public Fraction () {// default constructor
-		numerator = 1;
-		denominator = 1;
+		numerator = (int) rand.nextInt(10);
+		denominator = (int) rand.nextInt(9) + 1;
 	} 
 	
 	public Fraction (int n, int d ) { // parameterized constructor
