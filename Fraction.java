@@ -42,6 +42,11 @@ public class Fraction {
 	public String toString(){
 		return numerator + "/" + denominator;
 	}
+	
+	public double toDouble(){
+		return numerator/denominator;
+	}
+	
 	//Mutator Methods
 	public void setNum ( int n ){
 		numerator = n;
