@@ -44,10 +44,20 @@ public class Fraction {
 	}
 	
 	public double toDouble(){
-		return numerator/denominator;
+		return numerator*1.0 /denominator;
 	}
 	
+	
 	//Mutator Methods
+	
+	public void increaseNum(){
+		numerator++;
+	}
+	public void increaseDenom(){
+		denominator++;
+	}
+	
+	
 	public void setNum ( int n ){
 		numerator = n;
 	}
