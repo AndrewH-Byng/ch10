@@ -67,6 +67,15 @@ public class Fraction {
 		ans.reduce();
 		return ans;
 	}
+	
+	public static Fraction subtract ( Fraction a, Fraction b){
+		int n = a.getNum() * b.getDenom() - b.getNum() * a.getDenom();
+		int d = a.getDenom() * b.getDenom();
+		Fraction ans = new Fraction(n,d);
+		ans.reduce();
+		return ans; 
+	}
+	
 	public void reduce(){
 		if (numerator == 0){
 			denominator = 1;
